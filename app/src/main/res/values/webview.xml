@@ -1,0 +1,16 @@
+<resources>
+    <!-- 填写部署站点的 HTTPS origin（可含端口）。留空仍可测试本机通知。 -->
+    <string name="site_origin" translatable="false">https://pycd.cloud</string>
+    <string name="home_path" translatable="false">/</string>
+    <string name="conversation_path" translatable="false">/conversation/{characterId}</string>
+    <string name="moments_path" translatable="false">/moments</string>
+    <bool name="web_javascript">true</bool>
+    <bool name="web_dom_storage">true</bool>
+    <bool name="web_open_external_links">true</bool>
+    <!-- 仅列出必须在 WebView 内导航的 HTTPS 登录来源。设备注册始终只发给 site_origin。 -->
+    <string-array name="web_login_origins">
+        <item>https://github.com</item>
+        <item>https://graph.qq.com</item>
+        <item>https://xui.ptlogin2.qq.com</item>
+    </string-array>
+</resources>
